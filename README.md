@@ -1,2 +1,10 @@
 # my-learning-journey
-Tracking my tech growth - Varsha
+Hi, I'm Varsha.
+
+this repository will track:
+- My tech skills
+- Certifications
+- Practice projects
+- Growth mindset
+
+- #added introduction
